@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 49655478,
       "digest": "sha256:58faa0938a7b0d2f791281bddcd02542c8149aff19b9384cd5cc699d2d2753ab",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:33Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-darwin-arm64.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:3d3392c7353bcf09b1aadfe2ed761f892b611c2767e7fbc5ca6cbac20c61f6ed",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-darwin-arm64.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 52941221,
       "digest": "sha256:0c40653d72830ec3b72f0cd35e829d3daa3c7584671ae3a237126a08f18f195b",
-      "download_count": 8,
+      "download_count": 13,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:33Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-darwin-x64.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 61298400,
       "digest": "sha256:592e8204fa4c9920440476b0acbc186d55e8b19ed397204dcbf254d770688eb1",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64-musl.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 65033960,
       "digest": "sha256:61c2733fe9145a021477d1984ecd06ea40ea062452cbac64df3c9a057d6fa58f",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:854406aee0055d64d2a21f407f9be4c00799ac74c89a310c02ca0c30aa0b82a7",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 61869564,
       "digest": "sha256:e09cafb79c4d203af9efbd52c8e464b343dd9932671d99485941947e0fe050fe",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64-musl.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 65395208,
       "digest": "sha256:307763dd0748a79b9e52a6d18e93e987f206f57c71ba45dc556f573544c3ae20",
-      "download_count": 62,
+      "download_count": 88,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:69710e6c6a70d82d3efbb68c199ef4e1820db00f57e6dea9aefdfe1392f7d68b",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 64036497,
       "digest": "sha256:188b2398f28a003342d0a5b423760aaf0e4eac185db96fcd195dffc4ca9f6eec",
-      "download_count": 21,
+      "download_count": 34,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-windows-x64.exe.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:cc05b6c4944e9429b82384338c3b5f0c431019f48ab21aad0048d7a1d1e9f8a0",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/gloomberb-windows-x64.exe.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 338734776,
       "digest": "sha256:4831239d89ef23c7b65df6b7bf190bdbfe2bca6123a8a5e641490d4658366f5b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:44Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/GloomSetup.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 62425610,
       "digest": "sha256:7ed2e3ff3fa5f0666b6b7d7e7b505cdf1243f19442e3a9576202e3cd4da432af",
-      "download_count": 76,
+      "download_count": 93,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:33Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.tar.zst"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 82747272,
       "digest": "sha256:fcd7d1a1664d994233f9db73148f4a4101e660a1eeb9557e7119f9e1f3e9022d",
-      "download_count": 163,
+      "download_count": 212,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 64943791,
       "digest": "sha256:efa885ab2f187d8957f40e52f5c1a3a44448e6d8cf26dd0080a0bb1d00ee180d",
-      "download_count": 23,
+      "download_count": 30,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:33Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.dmg"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 62425610,
       "digest": "sha256:7ed2e3ff3fa5f0666b6b7d7e7b505cdf1243f19442e3a9576202e3cd4da432af",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:33Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.tar.zst"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 82753936,
       "digest": "sha256:52801c6a74e22c3d42f4aaef3be3d53c4dbcad15ccb6492e14ead9ef0318c1d1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:34Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 212,
       "digest": "sha256:577c58c73be435a168fbd6c3b26e0e2f651caa9523b20bdd67e75f6f6a97dbe9",
-      "download_count": 300,
+      "download_count": 515,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-macos-arm64-update.json"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 360877585,
       "digest": "sha256:f3d6e15229ec823d62fce843ac1b9c3b675104831eb6a705b32f2de2ef42f830",
-      "download_count": 42,
+      "download_count": 54,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:44Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloom.tar.zst"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 445158198,
       "digest": "sha256:14fee50fe320a900ffbb59414d85d7630de32b748ceaf94b4ec2fa8c462a8ca7",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:47Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloomberb.tar.zst"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 338734776,
       "digest": "sha256:4831239d89ef23c7b65df6b7bf190bdbfe2bca6123a8a5e641490d4658366f5b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:45Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomberbSetup.exe"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 338734776,
       "digest": "sha256:4831239d89ef23c7b65df6b7bf190bdbfe2bca6123a8a5e641490d4658366f5b",
-      "download_count": 68,
+      "download_count": 134,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:44Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomSetup.exe"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 200,
       "digest": "sha256:93f6ed261a2120f863eb7f49c602f00a1bc265c00f233944808dbe969c49f582",
-      "download_count": 196,
+      "download_count": 312,
       "created_at": "2026-12-08T22:15:29Z",
       "updated_at": "2026-12-08T22:15:30Z",
       "browser_download_url": "https://github.com/gloom-sh/gloomberb/releases/download/v0.20.29/stable-win-x64-update.json"
