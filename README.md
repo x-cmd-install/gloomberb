@@ -14,15 +14,15 @@ x install gloomberb
 
 ## Code insight
 
-Total: **696,391** lines of code across **3817** files in the top 5 languages.
+Total: **698,173** lines of code across **3828** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 510,064 | 71,088 | 43,932 | 3070 |
-| Tsx | 166,323 | 14,387 | 9,129 | 708 |
-| Json | 13,865 | 0 | 3 | 24 |
+| TypeScript | 510,883 | 71,177 | 44,007 | 3078 |
+| Tsx | 167,262 | 14,464 | 9,164 | 711 |
+| Json | 13,885 | 0 | 3 | 24 |
 | PowerShell | 3,685 | 238 | 353 | 13 |
-| Css | 1,636 | 248 | 28 | 2 |
+| Css | 1,640 | 249 | 28 | 2 |
 
 ## Source
 
@@ -32,73 +32,73 @@ Total: **696,391** lines of code across **3817** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.20.30-nightly.20261210.67.gddc9f02` (2026-12-08)
-- **Last commit**: 2026-12-11
+- **Latest**: `v0.20.33` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 2,914 · **Forks**: 226 · **Open issues**: 127 · **Contributors**: 22
+- **Stars**: 2,915 · **Forks**: 226 · **Open issues**: 127 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 3090 · **Open PRs**: 1 · **Closed issues**: 127 · **Open issues**: 0 · **Commits**: 3772
+- **Releases**: 133 · **Merged PRs**: 3103 · **Open PRs**: 0 · **Closed issues**: 127 · **Open issues**: 0 · **Commits**: 3795
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 63 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 80 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 38 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 66 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 84 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gloomberb-darwin-arm64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-darwin-arm64.gz) | 47.4 MiB | `native/darwin/arm64` |
-| [gloomberb-darwin-arm64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-darwin-arm64.gz.sha256) | 92 B | `native/darwin/arm64` |
-| [gloomberb-darwin-x64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-darwin-x64.gz) | 50.5 MiB | `native/darwin/x64` |
-| [gloomberb-darwin-x64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-darwin-x64.gz.sha256) | 90 B | `native/darwin/x64` |
-| [gloomberb-linux-arm64-musl.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64-musl.gz) | 58.5 MiB | `native/linux/arm64/musl` |
-| [gloomberb-linux-arm64-musl.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64-musl.gz.sha256) | 96 B | `native/linux/arm64/musl` |
-| [gloomberb-linux-arm64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64.gz) | 62.0 MiB | `native/linux/arm64` |
-| [gloomberb-linux-arm64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-arm64.gz.sha256) | 91 B | `native/linux/arm64` |
-| [gloomberb-linux-x64-musl.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64-musl.gz) | 59.0 MiB | `other` |
-| [gloomberb-linux-x64-musl.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64-musl.gz.sha256) | 94 B | `other` |
-| [gloomberb-linux-x64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64.gz) | 62.4 MiB | `other` |
-| [gloomberb-linux-x64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-linux-x64.gz.sha256) | 89 B | `other` |
-| [gloomberb-windows-x64.exe.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-windows-x64.exe.gz) | 61.1 MiB | `native/win/x64` |
-| [gloomberb-windows-x64.exe.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/gloomberb-windows-x64.exe.gz.sha256) | 95 B | `native/win/x64` |
-| [GloomSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/GloomSetup.exe) | 323.0 MiB | `other` |
-| [GloomSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/GloomSetup.exe.sha256) | 81 B | `other` |
-| [stable-macos-arm64-Gloom.app.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.tar.zst) | 59.5 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloom.app.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.tar.zst.sha256) | 103 B | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloom.app.zip](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.zip) | 78.9 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloom.app.zip.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.app.zip.sha256) | 99 B | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloom.dmg](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.dmg) | 61.9 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloom.dmg.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloom.dmg.sha256) | 95 B | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.app.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.tar.zst) | 59.5 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.app.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.tar.zst.sha256) | 107 B | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.app.zip](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.zip) | 78.9 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.app.zip.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.app.zip.sha256) | 103 B | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.dmg](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.dmg) | 61.9 MiB | `native/darwin/arm64` |
-| [stable-macos-arm64-Gloomberb.dmg.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-Gloomberb.dmg.sha256) | 99 B | `native/darwin/arm64` |
-| [stable-macos-arm64-update.json](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-update.json) | 212 B | `native/darwin/arm64` |
-| [stable-macos-arm64-update.json.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-macos-arm64-update.json.sha256) | 97 B | `native/darwin/arm64` |
-| [stable-win-x64-Gloom.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloom.tar.zst) | 344.2 MiB | `other` |
-| [stable-win-x64-Gloom.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloom.tar.zst.sha256) | 95 B | `other` |
-| [stable-win-x64-Gloomberb.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloomberb.tar.zst) | 424.5 MiB | `other` |
-| [stable-win-x64-Gloomberb.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-Gloomberb.tar.zst.sha256) | 99 B | `other` |
-| [stable-win-x64-GloomberbSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomberbSetup.exe) | 323.0 MiB | `other` |
-| [stable-win-x64-GloomberbSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomberbSetup.exe.sha256) | 100 B | `other` |
-| [stable-win-x64-GloomSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomSetup.exe) | 323.0 MiB | `other` |
-| [stable-win-x64-GloomSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-GloomSetup.exe.sha256) | 96 B | `other` |
-| [stable-win-x64-update.json](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-update.json) | 200 B | `other` |
-| [stable-win-x64-update.json.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.29/stable-win-x64-update.json.sha256) | 93 B | `other` |
+| [gloomberb-darwin-arm64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-darwin-arm64.gz) | 47.4 MiB | `native/darwin/arm64` |
+| [gloomberb-darwin-arm64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-darwin-arm64.gz.sha256) | 92 B | `native/darwin/arm64` |
+| [gloomberb-darwin-x64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-darwin-x64.gz) | 50.6 MiB | `native/darwin/x64` |
+| [gloomberb-darwin-x64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-darwin-x64.gz.sha256) | 90 B | `native/darwin/x64` |
+| [gloomberb-linux-arm64-musl.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-arm64-musl.gz) | 58.5 MiB | `native/linux/arm64/musl` |
+| [gloomberb-linux-arm64-musl.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-arm64-musl.gz.sha256) | 96 B | `native/linux/arm64/musl` |
+| [gloomberb-linux-arm64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-arm64.gz) | 62.1 MiB | `native/linux/arm64` |
+| [gloomberb-linux-arm64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-arm64.gz.sha256) | 91 B | `native/linux/arm64` |
+| [gloomberb-linux-x64-musl.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-x64-musl.gz) | 59.1 MiB | `other` |
+| [gloomberb-linux-x64-musl.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-x64-musl.gz.sha256) | 94 B | `other` |
+| [gloomberb-linux-x64.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-x64.gz) | 62.4 MiB | `other` |
+| [gloomberb-linux-x64.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-linux-x64.gz.sha256) | 89 B | `other` |
+| [gloomberb-windows-x64.exe.gz](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-windows-x64.exe.gz) | 61.1 MiB | `native/win/x64` |
+| [gloomberb-windows-x64.exe.gz.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/gloomberb-windows-x64.exe.gz.sha256) | 95 B | `native/win/x64` |
+| [GloomSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/GloomSetup.exe) | 323.3 MiB | `other` |
+| [GloomSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/GloomSetup.exe.sha256) | 81 B | `other` |
+| [stable-macos-arm64-Gloom.app.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.app.tar.zst) | 59.8 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloom.app.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.app.tar.zst.sha256) | 103 B | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloom.app.zip](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.app.zip) | 79.2 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloom.app.zip.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.app.zip.sha256) | 99 B | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloom.dmg](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.dmg) | 62.2 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloom.dmg.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloom.dmg.sha256) | 95 B | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.app.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.app.tar.zst) | 59.8 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.app.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.app.tar.zst.sha256) | 107 B | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.app.zip](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.app.zip) | 79.3 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.app.zip.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.app.zip.sha256) | 103 B | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.dmg](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.dmg) | 62.2 MiB | `native/darwin/arm64` |
+| [stable-macos-arm64-Gloomberb.dmg.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-Gloomberb.dmg.sha256) | 99 B | `native/darwin/arm64` |
+| [stable-macos-arm64-update.json](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-update.json) | 212 B | `native/darwin/arm64` |
+| [stable-macos-arm64-update.json.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-macos-arm64-update.json.sha256) | 97 B | `native/darwin/arm64` |
+| [stable-win-x64-Gloom.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-Gloom.tar.zst) | 344.4 MiB | `other` |
+| [stable-win-x64-Gloom.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-Gloom.tar.zst.sha256) | 95 B | `other` |
+| [stable-win-x64-Gloomberb.tar.zst](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-Gloomberb.tar.zst) | 424.8 MiB | `other` |
+| [stable-win-x64-Gloomberb.tar.zst.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-Gloomberb.tar.zst.sha256) | 99 B | `other` |
+| [stable-win-x64-GloomberbSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-GloomberbSetup.exe) | 323.3 MiB | `other` |
+| [stable-win-x64-GloomberbSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-GloomberbSetup.exe.sha256) | 100 B | `other` |
+| [stable-win-x64-GloomSetup.exe](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-GloomSetup.exe) | 323.3 MiB | `other` |
+| [stable-win-x64-GloomSetup.exe.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-GloomSetup.exe.sha256) | 96 B | `other` |
+| [stable-win-x64-update.json](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-update.json) | 200 B | `other` |
+| [stable-win-x64-update.json.sha256](https://github.com/vincelwt/gloomberb/releases/download/v0.20.33/stable-win-x64-update.json.sha256) | 93 B | `other` |
 
 ## Improve this data
 
@@ -109,4 +109,4 @@ Install metadata for gloomberb lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:54:39Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:42:18Z._
