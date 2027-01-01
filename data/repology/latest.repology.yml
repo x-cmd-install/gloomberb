@@ -2,8 +2,8 @@
   srcname: gloomberb-bin
   binname: gloomberb-bin
   visiblename: gloomberb-bin
-  version: 0.21.9
-  origversion: 0.21.9-1
+  version: 0.21.11
+  origversion: 0.21.11-1
   status: unique
   summary: Finance terminal, in your terminal
   maintainers:
@@ -14,9 +14,9 @@
   srcname: gloomberb-bin
   binname: gloomberb-bin
   visiblename: gloomberb-bin
-  version: 0.21.8
-  origversion: 0.21.8-1
-  status: outdated
+  version: 0.21.11
+  origversion: 0.21.11-1
+  status: unique
   summary: Finance terminal, in your terminal
   maintainers:
     - dominiquini@aur
