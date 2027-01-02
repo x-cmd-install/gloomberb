@@ -14,15 +14,15 @@ x install gloomberb
 
 ## Code insight
 
-Total: **812,775** lines of code across **4096** files in the top 5 languages.
+Total: **820,099** lines of code across **4104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 611,638 | 78,377 | 50,647 | 3305 |
-| Tsx | 178,035 | 15,290 | 9,630 | 744 |
-| Json | 15,065 | 0 | 3 | 29 |
+| TypeScript | 618,683 | 78,653 | 51,102 | 3312 |
+| Tsx | 178,307 | 15,284 | 9,623 | 745 |
+| Json | 15,064 | 0 | 3 | 29 |
 | PowerShell | 4,430 | 294 | 394 | 16 |
-| Css | 1,851 | 286 | 33 | 2 |
+| Css | 1,859 | 286 | 33 | 2 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **812,775** lines of code across **4096** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.21.12-nightly.20270101.104.gd5023d1` (2026-12-30)
-- **Last commit**: 2027-01-01
+- **Latest**: `v0.21.12-nightly.20270102.106.g45c51a4` (2026-12-30)
+- **Last commit**: 2027-01-02
 - **Assets in release**: 54
 
 ## Popularity
 
-- **Stars**: 2,970 · **Forks**: 231 · **Open issues**: 159 · **Contributors**: 22
+- **Stars**: 2,971 · **Forks**: 232 · **Open issues**: 166 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 3497 · **Open PRs**: 3 · **Closed issues**: 149 · **Open issues**: 10 · **Commits**: 4214
+- **Releases**: 149 · **Merged PRs**: 3510 · **Open PRs**: 14 · **Closed issues**: 149 · **Open issues**: 17 · **Commits**: 4227
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 36 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 62 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 89 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-11 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-03 | 36 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 62 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 89 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-07 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-12 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for gloomberb lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:26Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:55:48Z._
