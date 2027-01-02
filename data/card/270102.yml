@@ -1,0 +1,179 @@
+about:
+  description: "Open-source market research, in your terminal."
+  license: MIT
+  homepage: https://gloom.sh
+  head: d9af4a4
+  archived: false
+  latestVersion: "v0.21.12-nightly.20270102.106.g45c51a4"
+  latestRelease: "v0.21.11"
+  latestPrerelease: "v0.21.12-nightly.20270102.106.g45c51a4"
+  collectedAt: 2027-01-02T05:55:10Z
+timeline:
+  created: 2026-03-25
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2026-12-30
+  lastPrerelease: 2027-01-02
+popularity:
+  star: 2971
+  watcher: 9
+  fork: 232
+  release: 149
+  contributor: 22
+  pullRequest: 3652
+  issue: 166
+language:
+  TypeScript: 46461885
+  PowerShell: 226785
+  CSS: 93047
+  Shell: 31450
+  C#: 21957
+  Python: 20485
+  Inno Setup: 9980
+  Swift: 7230
+  C: 6244
+  JavaScript: 4270
+totalBytes: 46883333
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 36
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 62
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 89
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 149
+  mergedPR: 3510
+  openPR: 14
+  closedIssue: 149
+  openIssue: 17
+  commit: 4227
+---
+path: /home/runner/.x-repo/github.com/vincelwt/gloomberb
+collectedAt: 2027-01-02T05:55:23Z
+loc:
+  TypeScript:
+    code: 618683
+    comments: 78653
+    blanks: 51102
+    files: 3312
+  Tsx:
+    code: 178307
+    comments: 15284
+    blanks: 9623
+    files: 745
+  Json:
+    code: 15064
+    comments: 0
+    blanks: 3
+    files: 29
+  PowerShell:
+    code: 4430
+    comments: 294
+    blanks: 394
+    files: 16
+  Css:
+    code: 1859
+    comments: 286
+    blanks: 33
+    files: 2
+  Sh:
+    code: 727
+    comments: 97
+    blanks: 94
+    files: 6
+  CSharp:
+    code: 387
+    comments: 34
+    blanks: 26
+    files: 2
+  Python:
+    code: 362
+    comments: 19
+    blanks: 46
+    files: 2
+  Swift:
+    code: 113
+    comments: 18
+    blanks: 12
+    files: 1
+  C:
+    code: 89
+    comments: 39
+    blanks: 22
+    files: 2
+  JavaScript:
+    code: 66
+    comments: 26
+    blanks: 9
+    files: 1
+  Svg:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 4
+  Toml:
+    code: 2
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1405
+    blanks: 646
+    files: 23
+  Text:
+    code: 0
+    comments: 161
+    blanks: 39
+    files: 2
+total:
+  code: 820298
+  comments: 96317
+  blanks: 62060
+  files: 4148
+---
+
+---
